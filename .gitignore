@@ -8,7 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+.env
+env/
+venv/
 .ipynb_checkpoints/
-*.env 
+.virtual_documents/
  
  
